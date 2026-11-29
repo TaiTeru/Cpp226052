@@ -25,5 +25,5 @@ int main() {
 	char chuoi_1[50] = "Hello";
 	char chuoi_2[] = "Welcome to the World";
 	Noi_Chuoi(chuoi_1, chuoi_2);
-	printf("Chuoi sau khi noi: \"%s\"\n", chuoi_1);
+	printf("Chuoi sau khi noi : \"%s\"\n", chuoi_1);
 }
