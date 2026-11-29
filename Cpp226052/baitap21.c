@@ -20,11 +20,13 @@ void ChuanHoaChuoi(char* chuoi) {
     while (chuoi[i] != '\0') {
         if (chuoi[i] != ' ') {
             if (tudautien == 1) {
-                chuoi[j++] = toupper(chuoi[i]);
+                chuoi[j] = toupper(chuoi[i]);
+                j++;
                 tudautien = 0;
             }
             else {
-                chuoi[j++] = tolower(chuoi[i]);
+                chuoi[j] = tolower(chuoi[i]);
+                j++;
             }
         }
         else {
