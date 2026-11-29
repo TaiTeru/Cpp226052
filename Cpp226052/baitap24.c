@@ -9,7 +9,8 @@
 int KiemTraChuoi(char* chuoia, char* chuoib) {
 	
 	if (chuoib[0] == '\0') {
-		return 0;
+		printf("Ket qua: Chuoi B KHONG xuat hien trong chuoi A!\n");
+		return;
 	}
 
 	for (int i = 0; chuoia[i] != '\0'; i++) {
@@ -18,10 +19,11 @@ int KiemTraChuoi(char* chuoia, char* chuoib) {
 			j++;
 		}
 		if (chuoib[j] == '\0') {
-			return 1;
+			printf("Ket qua: Chuoi B CO xuat hien trong chuoi A!\n");
+			return;
 		}
 	}
-	return 0;
+	printf("Ket qua: Chuoi B KHONG xuat hien trong chuoi A!\n");
 }
 
 
@@ -34,11 +36,6 @@ int main() {
 	printf("Nhap chuoi b: ");
 	fgets(chuoi_b, sizeof(chuoi_b), stdin);
 	chuoi_b[strcspn(chuoi_b, "\n")] = '\0';
-	if (KiemTraChuoi(chuoi_a, chuoi_b) == 1) {
-		printf("Ket qua: Chuoi B CO xuat hien trong chuoi A!\n");
-	}
-	else {
-		printf("Ket qua: Chuoi B KHONG xuat hien trong chuoi A!\n");
-	}
+	KiemTraChuoi(chuoi_a, chuoi_b);
 
 }
