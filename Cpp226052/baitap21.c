@@ -31,7 +31,8 @@ void ChuanHoaChuoi(char* chuoi) {
         }
         else {
             if (tudautien == 0) {
-                chuoi[j++] = ' ';
+                chuoi[j] = ' ';
+                j++;
                 tudautien = 1;
             }
         }
