@@ -6,7 +6,7 @@
 #include <stdlib.h>
 
 /* 
-* Viet ham tinh va tra ra diem trung binh cua 1 hoc sinh (diem toan + diem van /2)
+* Viet ham tinh va tra ra diem trung binh cua 1 hoc sinh (diem toan + diem van /2)...
 */
 
 typedef struct {
