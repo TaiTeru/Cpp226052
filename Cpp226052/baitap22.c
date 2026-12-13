@@ -21,7 +21,7 @@ void Noi_Chuoi(char* chuoi1, char* chuoi2) {
 	*chuoi1 = '\0';
 }
 
-int main() {
+int main_baitap22() {
 	char chuoi_1[50] = "Hello";
 	char chuoi_2[] = "Welcome to the World";
 	Noi_Chuoi(chuoi_1, chuoi_2);

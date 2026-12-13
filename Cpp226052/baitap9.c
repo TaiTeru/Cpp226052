@@ -4,7 +4,7 @@
 #include <stdlib.h>
 #include <time.h>
 
-void main()
+void main_baitap9()
 {
 	/*
 	* Bai tap ve ATM

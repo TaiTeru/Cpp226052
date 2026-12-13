@@ -4,7 +4,7 @@
 #include <stdlib.h>
 #include <time.h>
 
-void main()
+void main_baitap15()
 {
 	/*
 	* Bai tap mang tim so nguyen to

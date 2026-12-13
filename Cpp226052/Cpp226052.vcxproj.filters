@@ -21,5 +21,85 @@
     <ClCompile Include="baitap2.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="baitap3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap4.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap5.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap6.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap7.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap8.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap9.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap10.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap11.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap12.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap13.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap15.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap16.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap19.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap21.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="lib.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap22.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap23.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap24.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="baitap25.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="261130.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="261130_1.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="261211.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="aaa.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="bt_venha26_12_13.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="lib.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

@@ -4,7 +4,7 @@
 #include <stdlib.h>
 #include <time.h>
 
-void main()
+void main_baitap12()
 {
 	/*
 	*	Mo phong ATM voi so tien nhap la boi so cua 50.000 VND

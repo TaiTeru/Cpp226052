@@ -45,7 +45,7 @@ void ChuanHoaChuoi(char* chuoi) {
     chuoi[j] = '\0';
 }
 
-int main()
+int main_baitap21()
 {
     char chuoi[50];
     printf("Nhap chuoi: ");

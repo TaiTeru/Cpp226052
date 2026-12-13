@@ -139,8 +139,36 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="261130.c" />
+    <ClCompile Include="261130_1.c" />
+    <ClCompile Include="261211.c" />
+    <ClCompile Include="aaa.c" />
+    <ClCompile Include="baitap10.c" />
+    <ClCompile Include="baitap11.c" />
+    <ClCompile Include="baitap12.c" />
+    <ClCompile Include="baitap13.c" />
+    <ClCompile Include="baitap16.c" />
+    <ClCompile Include="baitap19.c" />
     <ClCompile Include="baitap2.c" />
     <ClCompile Include="baitap1.c" />
+    <ClCompile Include="baitap22.c" />
+    <ClCompile Include="baitap23.c" />
+    <ClCompile Include="baitap24.c" />
+    <ClCompile Include="baitap25.c" />
+    <ClCompile Include="baitap3.c" />
+    <ClCompile Include="baitap4.c" />
+    <ClCompile Include="baitap5.c" />
+    <ClCompile Include="baitap6.c" />
+    <ClCompile Include="baitap7.c" />
+    <ClCompile Include="baitap8.c" />
+    <ClCompile Include="baitap9.c" />
+    <ClCompile Include="baitap15.c" />
+    <ClCompile Include="bt_venha26_12_13.c" />
+    <ClCompile Include="lib.c" />
+    <ClCompile Include="baitap21.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="lib.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

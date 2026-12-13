@@ -27,7 +27,7 @@ int KiemTraChuoi(char* chuoia, char* chuoib) {
 }
 
 
-int main() {
+int main_baitap24	() {
 	char chuoi_a[100];
 	char chuoi_b[100];
 	printf("Nhap chuoi a: ");

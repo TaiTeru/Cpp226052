@@ -4,7 +4,7 @@
 #include <stdlib.h>
 #include <time.h>
 
-void main()
+void main_baitap11()
 {
 	/*
 	*	Tim boi chung nho nhat cua a,b.

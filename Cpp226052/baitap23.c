@@ -22,7 +22,7 @@ char* TimKyTu(char* chuoi, char kytu) {
 
 
 
-int main() {
+int main_baitap23() {
 	char chuoi[100];
 	char c;
 	printf("Nhap chuoi: ");

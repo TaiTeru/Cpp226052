@@ -4,7 +4,7 @@
 #include <stdlib.h>
 #include <time.h>
 
-void main()
+void main_baitap19()
 {
 	/*
 * Bài 13. Menu quản lý danh sách số nguyên

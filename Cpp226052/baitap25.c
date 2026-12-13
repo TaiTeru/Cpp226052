@@ -28,7 +28,7 @@ void boc_tach_email(char* email, char* username, char* domain) {
 }
 
 
-int main() {
+int main_baitap25() {
     char* email = "admin@binance.com";
     char username[100] = {0};
     char domain[100] = { 0 };
