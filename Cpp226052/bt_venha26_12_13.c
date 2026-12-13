@@ -6,7 +6,7 @@
 #include <stdlib.h>
 
 /* 
-* Viet ham tinh va tra ra diem trung binh cua 1 hoc sinh (diem toan + diem van /2)...
+* Tim hoc sinh gioi toan
 */
 
 typedef struct {
@@ -23,6 +23,18 @@ void tinh_diem_trung_binh(hoc_sinh* hs, int n) {
 		hs[i].diem_trung_binh = (hs[i].diem_toan + hs[i].diem_van) / 2.0;
 	}
 
+}
+
+void tim_hoc_sinh_gioi_toan(hoc_sinh* hs, int n) {
+	float max_diem_toan = hs[0].diem_toan;
+	for (int i = 1; i < n;i++) {
+		if (hs[i].diem_toan > max_diem_toan) {
+			max_diem_toan = hs[i].diem_toan;
+			printf("Hoc sinh co diem toan cao nhat: %s (%.1f diem)\n", hs[i].ten, hs[i].diem_toan);
+		}
+	}
+
+	
 }
 
 void in_ket_qua(hoc_sinh* hs, int n) {
@@ -42,6 +54,8 @@ int main() {
 		{ "Khoi",10,9.5,1.5 }
 
 	};
-	tinh_diem_trung_binh(hoc_sinh_t, sizeof(hoc_sinh_t)/sizeof(hoc_sinh_t[0]));
-	in_ket_qua(hoc_sinh_t, sizeof(hoc_sinh_t) / sizeof(hoc_sinh_t[0]));
+	//tinh_diem_trung_binh(hoc_sinh_t, sizeof(hoc_sinh_t)/sizeof(hoc_sinh_t[0]));
+	//in_ket_qua(hoc_sinh_t, sizeof(hoc_sinh_t) / sizeof(hoc_sinh_t[0]));
+	int so_luong = sizeof(hoc_sinh_t) / sizeof(hoc_sinh_t[0]);
+	tim_hoc_sinh_gioi_toan(hoc_sinh_t,so_luong );
 }
