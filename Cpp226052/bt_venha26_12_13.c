@@ -30,11 +30,30 @@ void tim_hoc_sinh_gioi_toan(hoc_sinh* hs, int n) {
 	for (int i = 1; i < n;i++) {
 		if (hs[i].diem_toan > max_diem_toan) {
 			max_diem_toan = hs[i].diem_toan;
+		}
+	}
+	for (int i = 0; i < n; i++) {
+		if (hs[i].diem_toan == max_diem_toan) {
 			printf("Hoc sinh co diem toan cao nhat: %s (%.1f diem)\n", hs[i].ten, hs[i].diem_toan);
 		}
 	}
-
 	
+}
+
+void tim_hoc_sinh_dtb_cao_nhat(hoc_sinh* hs, int n) {
+	float max_dtb = hs[0].diem_trung_binh;
+	for (int i = 1; i < n;i++) {
+		if (hs[i].diem_trung_binh > max_dtb) {
+			max_dtb = hs[i].diem_trung_binh;
+			
+		}
+	}
+	for (int i = 0; i < n; i++) {
+		if (hs[i].diem_trung_binh == max_dtb) {
+			printf("Hoc sinh co diem trung binh cao nhat: %s (%.1f diem)\n", hs[i].ten, hs[i].diem_trung_binh);
+		}
+	}
+
 }
 
 void in_ket_qua(hoc_sinh* hs, int n) {
@@ -42,6 +61,7 @@ void in_ket_qua(hoc_sinh* hs, int n) {
 		printf("Ten: %s | Tuoi: %d | Toan: %.1f | Van: %.1f | DTB: %.2f\n",
 			hs[i].ten, hs[i].tuoi, hs[i].diem_toan, hs[i].diem_van, hs[i].diem_trung_binh);
 	}
+	printf("\n");
 }
 
 int main() {
@@ -54,8 +74,12 @@ int main() {
 		{ "Khoi",10,9.5,1.5 }
 
 	};
-	//tinh_diem_trung_binh(hoc_sinh_t, sizeof(hoc_sinh_t)/sizeof(hoc_sinh_t[0]));
-	//in_ket_qua(hoc_sinh_t, sizeof(hoc_sinh_t) / sizeof(hoc_sinh_t[0]));
 	int so_luong = sizeof(hoc_sinh_t) / sizeof(hoc_sinh_t[0]);
+	tinh_diem_trung_binh(hoc_sinh_t, sizeof(hoc_sinh_t)/sizeof(hoc_sinh_t[0]));
+	in_ket_qua(hoc_sinh_t, sizeof(hoc_sinh_t) / sizeof(hoc_sinh_t[0]));
+	
 	tim_hoc_sinh_gioi_toan(hoc_sinh_t,so_luong );
+	tim_hoc_sinh_dtb_cao_nhat(hoc_sinh_t, so_luong);
+
+
 }
