@@ -34,7 +34,7 @@ void tim_hoc_sinh_gioi_toan(hoc_sinh* hs, int n) {
 	}
 	for (int i = 0; i < n; i++) {
 		if (hs[i].diem_toan == max_diem_toan) {
-			printf("Hoc sinh co diem toan cao nhat: %s (%.1f diem)\n", hs[i].ten, hs[i].diem_toan);
+			printf("Hoc sinh co diem toan cao nhat:%s (%.1f diem)\n", hs[i].ten, hs[i].diem_toan);
 		}
 	}
 	
